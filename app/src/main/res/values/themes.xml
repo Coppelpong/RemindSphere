@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Group03_RemindSphere" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.RemindSphere.Starting" parent="Theme.SplashScreen">
+        <!-- Warna background splash screen (misal putih atau ungu) -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <!-- Logo aplikasi yang muncul di tengah -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <!-- Tema utama aplikasi setelah splash selesai -->
+        <item name="postSplashScreenTheme">@style/Theme.Group03_RemindSphere</item>
+    </style>
+</resources>
